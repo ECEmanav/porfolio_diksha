@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diksha Behl | Finance & Operations Analytics Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --brand-primary: #00ff88;
+            --brand-secondary: #00d2ff;
+            --bg-dark: #09090b;
+            --card-bg: #18181b;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: #f4f4f5;
+        }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .glass {
+            background: rgba(24, 24, 27, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, var(--brand-primary), var(--brand-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .grid-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <div class="fixed inset-0 grid-pattern -z-10"></div>
+
+    <nav class="fixed top-0 w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <span class="font-bold tracking-tighter text-xl">DB<span class="text-[#00ff88]">.</span></span>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-zinc-400">
+                <a href="#home" class="hover:text-white transition-colors">Home</a>
+                <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+                <a href="mailto:dikshabehl11@gmail.com" class="text-[#00ff88] hover:opacity-80 transition-opacity">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+                <div class="flex-1 space-y-6">
+                    <div class="inline-block px-3 py-1 glass rounded-full text-xs font-semibold tracking-widest uppercase text-[#00ff88]">
+                        Business Analyst II @ Amazon
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+                        Transforming <span class="gradient-text">Data</span> into Global Operational <span class="italic">Impact.</span>
+                    </h1>
+                    <p class="text-zinc-400 text-lg md:text-xl max-w-2xl leading-relaxed">
+                        Senior Analytics professional in London, specializing in Finance & Operations. Delivering multi-million dollar ROI through AWS-driven automation and advanced data modeling.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#experience" class="px-8 py-3 bg-white text-black font-bold rounded-full hover:bg-[#00ff88] transition-colors">View Experience</a>
+                        <div class="flex gap-4">
+                            <a href="#" class="p-3 glass rounded-full hover:border-[#00ff88] transition-all"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                            <a href="#" class="p-3 glass rounded-full hover:border-[#00ff88] transition-all"><i data-lucide="mail" class="w-5 h-5"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 relative hidden lg:block">
+                    <div class="w-80 h-80 bg-gradient-to-br from-[#00ff88] to-[#00d2ff] rounded-3xl blur-[120px] absolute -z-10 opacity-20"></div>
+                    <div class="glass p-8 rounded-3xl space-y-6 animate-float">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center"><i data-lucide="trending-up" class="text-[#00ff88]"></i></div>
+                            <div><p class="text-xs text-zinc-500 uppercase">Annualized Savings</p><p class="text-2xl font-bold">$3.5M+</p></div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center"><i data-lucide="cpu" class="text-[#00d2ff]"></i></div>
+                            <div><p class="text-xs text-zinc-500 uppercase">Process Efficiency</p><p class="text-2xl font-bold">65% Improved</p></div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center"><i data-lucide="database" class="text-[#a855f7]"></i></div>
+                            <div><p class="text-xs text-zinc-500 uppercase">Data Accuracy</p><p class="text-2xl font-bold">99.8%</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 px-6 bg-[#0c0c0e]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 flex items-center gap-4">
+                <span class="w-10 h-[2px] bg-[#00ff88]"></span>
+                Professional Experience
+            </h2>
+            
+            <div class="space-y-12">
+                <!-- Amazon II -->
+                <div class="reveal glass p-8 rounded-2xl border-l-4 border-l-[#00ff88]">
+                    <div class="flex flex-col md:flex-row justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold">Business Analyst II — Finance & Operations</h3>
+                            <p class="text-[#00ff88] font-medium">Amazon – EU Sort Center Analytics</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-zinc-400 mono">Sep 2024 – Present</p>
+                            <p class="text-sm text-zinc-500">London, UK</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 text-zinc-400">
+                        <li class="flex gap-3"><i data-lucide="chevron-right" class="w-5 h-5 text-[#00ff88] flex-shrink-0"></i> Secured approval for <span class="text-white font-semibold italic">$100M incremental budget</span> for global robotics through ROI cases.</li>
+                        <li class="flex gap-3"><i data-lucide="chevron-right" class="w-5 h-5 text-[#00ff88] flex-shrink-0"></i> Automated reporting via AWS Lambda & QuickSight, saving <span class="text-white font-semibold">4,000+ hours annually</span>.</li>
+                        <li class="flex gap-3"><i data-lucide="chevron-right" class="w-5 h-5 text-[#00ff88] flex-shrink-0"></i> Built SQL/Python productivity models spanning 150M+ records with 99.8% accuracy.</li>
+                    </ul>
+                </div>
+
+                <!-- Amazon I -->
+                <div class="reveal glass p-8 rounded-2xl border-l-4 border-l-zinc-700">
+                    <div class="flex flex-col md:flex-row justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold">Data Analyst — Operational & Financial</h3>
+                            <p class="text-zinc-400 font-medium italic">Amazon – Global Central Operations</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-zinc-400 mono">Jul 2022 – Sep 2024</p>
+                            <p class="text-sm text-zinc-500">London, UK</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 text-zinc-400">
+                        <li class="flex gap-3"><i data-lucide="chevron-right" class="w-5 h-5 text-zinc-600 flex-shrink-0"></i> Reduced MBR reporting cycle from 118 hours to <span class="text-white font-semibold">3 hours</span> using Tableau/QuickSight.</li>
+                        <li class="flex gap-3"><i data-lucide="chevron-right" class="w-5 h-5 text-zinc-600 flex-shrink-0"></i> Lowered annual coaching costs by 83% using survival analysis (Kaplan-Meier).</li>
+                    </ul>
+                </div>
+
+                <!-- Others Grid -->
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="reveal glass p-6 rounded-2xl">
+                        <p class="text-xs text-[#00ff88] uppercase mb-2">NHS Internship</p>
+                        <h4 class="text-xl font-bold mb-1">Payroll Officer Intern</h4>
+                        <p class="text-zinc-500 text-sm mb-4">£500M+ Annual Payroll Reporting</p>
+                        <p class="text-zinc-400 text-sm">Developed ARIMA models with 2.8% forecasting error.</p>
+                    </div>
+                    <div class="reveal glass p-6 rounded-2xl">
+                        <p class="text-xs text-[#00ff88] uppercase mb-2">Fintech Platforms</p>
+                        <h4 class="text-xl font-bold mb-1">Business Analyst</h4>
+                        <p class="text-zinc-500 text-sm mb-4">Thoughts2Binary</p>
+                        <p class="text-zinc-400 text-sm">Reduced development cycles by 40% for Australian P2P lending platforms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div class="space-y-6">
+                    <h2 class="text-3xl font-bold">Technical <br/><span class="gradient-text">Stack</span></h2>
+                    <p class="text-zinc-500">Leveraging industry-standard tools to drive financial governance and operational excellence.</p>
+                </div>
+                <div class="lg:col-span-2 grid md:grid-cols-2 gap-6">
+                    <div class="glass p-6 rounded-2xl">
+                        <div class="flex items-center gap-3 mb-4 text-[#00ff88]">
+                            <i data-lucide="database"></i>
+                            <h3 class="font-bold">Data & Engineering</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2 text-sm">
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">SQL</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">Python</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">dbt</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">AWS Redshift</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">Databricks</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">Git</span>
+                        </div>
+                    </div>
+                    <div class="glass p-6 rounded-2xl">
+                        <div class="flex items-center gap-3 mb-4 text-[#00d2ff]">
+                            <i data-lucide="pie-chart"></i>
+                            <h3 class="font-bold">BI & Visualization</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2 text-sm">
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">QuickSight</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">Tableau</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">Power BI</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">Alteryx</span>
+                        </div>
+                    </div>
+                    <div class="glass p-6 rounded-2xl">
+                        <div class="flex items-center gap-3 mb-4 text-[#a855f7]">
+                            <i data-lucide="briefcase"></i>
+                            <h3 class="font-bold">Domain Expertise</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-2 text-sm">
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">ROI Analysis</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">Financial Modeling</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">P&L Reporting</span>
+                            <span class="px-3 py-1 bg-zinc-800 rounded-full">Cohort Analysis</span>
+                        </div>
+                    </div>
+                    <div class="glass p-6 rounded-2xl">
+                        <div class="flex items-center gap-3 mb-4 text-zinc-400">
+                            <i data-lucide="graduation-cap"></i>
+                            <h3 class="font-bold">Education</h3>
+                        </div>
+                        <div class="text-xs space-y-2">
+                            <p><span class="text-white font-medium">M.Sc. Business Analytics</span> - Southampton (Distinction 89.9%)</p>
+                            <p><span class="text-white font-medium">MTech Computer Science (ML)</span> - Amity (Top 5%)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6 bg-[#0c0c0e]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12">Strategic Projects</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="reveal group relative p-px bg-gradient-to-br from-zinc-700 to-zinc-900 rounded-3xl overflow-hidden">
+                    <div class="bg-[#18181b] p-8 h-full rounded-[calc(1.5rem-1px)] relative z-10">
+                        <div class="flex justify-between items-start mb-4">
+                            <i data-lucide="shield-check" class="text-[#00ff88] w-8 h-8"></i>
+                            <span class="text-xs mono text-zinc-500">Machine Learning / Finance</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Credit Risk & Consumer Lending</h3>
+                        <p class="text-zinc-400 mb-6">Built an LGD prediction framework using fractional regression and ensemble ML (LightGBM) for a U.S. peer-to-peer dataset.</p>
+                        <div class="flex gap-2">
+                            <span class="px-2 py-1 text-[10px] bg-zinc-800 border border-zinc-700 rounded">Python</span>
+                            <span class="px-2 py-1 text-[10px] bg-zinc-800 border border-zinc-700 rounded">Ensemble ML</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal group relative p-px bg-gradient-to-br from-zinc-700 to-zinc-900 rounded-3xl overflow-hidden">
+                    <div class="bg-[#18181b] p-8 h-full rounded-[calc(1.5rem-1px)] relative z-10">
+                        <div class="flex justify-between items-start mb-4">
+                            <i data-lucide="message-square" class="text-[#00d2ff] w-8 h-8"></i>
+                            <span class="text-xs mono text-zinc-500">NLP / Tableau</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Consumer Sentiment Analytics</h3>
+                        <p class="text-zinc-400 mb-6">Analyzed 311K+ tweets using SQL-driven pipelines to deliver sentiment insights via real-time Tableau dashboards.</p>
+                        <div class="flex gap-2">
+                            <span class="px-2 py-1 text-[10px] bg-zinc-800 border border-zinc-700 rounded">NLP</span>
+                            <span class="px-2 py-1 text-[10px] bg-zinc-800 border border-zinc-700 rounded">Tableau</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 px-6 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
+            <div>
+                <h2 class="text-4xl font-bold mb-4">Let's drive <span class="gradient-text">results.</span></h2>
+                <p class="text-zinc-400">Currently based in London, UK. Open to collaborative opportunities.</p>
+            </div>
+            <div class="flex flex-col items-end gap-4">
+                <a href="mailto:dikshabehl11@gmail.com" class="text-2xl font-bold hover:text-[#00ff88] transition-colors">dikshabehl11@gmail.com</a>
+                <div class="flex gap-6">
+                    <a href="#" class="text-zinc-500 hover:text-white">LinkedIn</a>
+                    <a href="#" class="text-zinc-500 hover:text-white">GitHub</a>
+                    <a href="#" class="text-zinc-500 hover:text-white">Resume</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-zinc-900 text-center">
+            <p class="text-zinc-600 text-xs uppercase tracking-widest">&copy; 2024 Diksha Behl. Built with Precision.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        
+        // Scroll reveal animation
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
